@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing:border-box;
+    
+}
+.container{
+    width:100%;
+    height:100vh;
+    padding:40px;
+    display: flex;
+    flex-direction:column;
+    justify-content:center;
+      align-items:center;
+     
+
+}
+
+body{
+    background-color:rgb(13, 13, 177);
+    overflow-x: hidden;
+}
+h1{
+    font-size:100px;
+    text-transform:uppercase;
+    margin-bottom:15px;
+}
+.gameBoard{
+    width:450px;
+    display:flex;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+.box{
+    width:130px;
+    height:150px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:black;
+    font-size:100px;
+    border-right:2px solid;
+    border-bottom:2px solid;
+    
+}
+/*here we write this for removing border-right(3n)*/
+.box:nth-child(3n){
+    border-right:none;
+}
+/*here we write this for removing border-bottom(9,8,7)*/
+.box:nth-child(9){
+    border-bottom:none;
+}
+.box:nth-child(8){
+    border-bottom:none;
+}
+.box:nth-child(7){
+    border-bottom:none;
+}
+button{
+    padding:8px 15px;
+    border-radius:15px;
+    width:20%;
+    background-color:rgb(10, 10, 94);
+    color:rgb(122, 114, 114);
+border:none;
+font-size:15px;
+transition:all .3s ease;
+}
+button:hover{
+    transform:translatey(-2px);
+}
+
+
+@media screen and (max-width:480px){
+    h1{
+        font-size:30px
+
+    }
+    .container{
+        
+         padding:20px;
+    
+    
+
+    }
+    .box{
+        font-size:50px;
+   
+    
+    }
+    
+    button{
+   padding:7px 13px;
+   font-size:12px;
+    }
+}
